@@ -1,6 +1,29 @@
 {
  "recipes": [
   {
+   "id": "r-mxfv01erpl2",
+   "name": "Pancakes faciles",
+   "type": "petit-dej",
+   "cook": "",
+   "servings": "",
+   "src": "Ajoutée",
+   "date": "2026-12-09",
+   "url": "https://youtube.com/watch?v=__fqhZOUBrU&si=nXP8VlQcxZyiDEOV",
+   "btn": "Voir la vidéo ↗",
+   "lvl": "user",
+   "ing": [],
+   "probable": [],
+   "ingNote": "",
+   "steps": [],
+   "stepsNote": "",
+   "tips": [],
+   "sum": "",
+   "ts": 1796804489763,
+   "meals": [],
+   "status": "essayer",
+   "pairs": []
+  },
+  {
    "id": "r-mxfsfvt5nkh",
    "name": "One Potato & One Egg! Quick Recipe Perfect For Breakfast",
    "type": "petit-dej",
