@@ -1,6 +1,29 @@
 {
  "recipes": [
   {
+   "id": "r-mxiqiz3nezv",
+   "name": "Les meilleures galettes de pommes de terre maison ! Faciles et croustill...",
+   "type": "aclasser",
+   "cook": "",
+   "servings": "",
+   "src": "Ajoutée",
+   "date": "2026-12-11",
+   "url": "https://youtube.com/watch?v=VPrenMs3KK0&si=0sHPlNFC0OM4nUWb",
+   "btn": "Voir la vidéo ↗",
+   "lvl": "user",
+   "ing": [],
+   "probable": [],
+   "ingNote": "",
+   "steps": [],
+   "stepsNote": "",
+   "tips": [],
+   "sum": "",
+   "ts": 1796978373684,
+   "meals": [],
+   "status": "essayer",
+   "pairs": []
+  },
+  {
    "id": "r-mxfv01erpl2",
    "name": "Pancakes faciles",
    "type": "petit-dej",
