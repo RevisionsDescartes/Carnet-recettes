@@ -45,7 +45,15 @@
    "url": "https://youtube.com/shorts/paFbhWepVb4?si=TxJvdmb7B02av9Zn",
    "btn": "Voir la vidéo ↗",
    "lvl": "user",
-   "ing": [],
+   "ing": [
+    "Ingrédients",
+    "2 cuillères à soupe de beurre (0:06)",
+    "2 cuillères à soupe de farine (0:08)",
+    "1 tasse de lait entier (0:15)",
+    "6 onces de fromage cheddar râpé (plus un peu en extra dans la vidéo) (0:21, 0:28)",
+    "1/4 de cuillère à café de poudre de chili (0:31)",
+    "Sel (0:33)"
+   ],
    "probable": [],
    "ingNote": "",
    "steps": [
@@ -57,7 +65,7 @@
    ],
    "stepsNote": "",
    "tips": [],
-   "sum": "",
+   "sum": "Ingrédients, 2 cuillères à soupe de beurre (0:06), 2 cuillères à soupe de farine (0:08), 1 tasse de lait entier (0:15)",
    "ts": 1797529420698,
    "meals": [],
    "status": "essayer",
