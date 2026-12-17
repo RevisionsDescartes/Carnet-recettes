@@ -37,7 +37,7 @@
   {
    "id": "r-mxrultp52nt",
    "name": "How I made cheese dip",
-   "type": "sauces",
+   "type": "brico",
    "cook": "",
    "servings": "",
    "src": "Ajoutée",
@@ -48,7 +48,13 @@
    "ing": [],
    "probable": [],
    "ingNote": "",
-   "steps": [],
+   "steps": [
+    "Étapes",
+    "Faire le roux : Faites chauffer le beurre et mélangez-y la farine à feu moyen (0:06-0:10). Fouettez jusqu'à ce que ça fasse des bulles, puis continuez pendant une minute (0:10-0:13).",
+    "Incorporer le lait : Ajoutez le lait entier en fouettant jusqu'à ce qu'il mijote et épaississe assez pour napper une cuillère, puis coupez le feu (0:14-0:18).",
+    "Ajouter le fromage : Retirez la casserole du feu et incorporez le cheddar râpé une poignée à la fois (0:20-0:23). Ajouter trop de fromage rend la sauce plus épaisse (0:24-0:30).",
+    "Assaisonner : Ajoutez la poudre de chili et le sel, puis mélangez avant de servir avec des chips (0:31-0:38)."
+   ],
    "stepsNote": "",
    "tips": [],
    "sum": "",
